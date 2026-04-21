@@ -11,7 +11,7 @@ app.use(cookieParser());
 
 // 🔥 CORS FIX (MOST IMPORTANT)
 app.use(cors({
-  origin: "http://localhost:5173", // frontend URL
+  origin: ["http://localhost:5173", "http://localhost:5174"], // allow both frontend ports
   credentials: true
 }));
 
